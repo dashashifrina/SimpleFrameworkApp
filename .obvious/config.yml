@@ -1,0 +1,15 @@
+﻿# Obvious repository policy — dashashifrina/SimpleFrameworkApp
+# Detected from GitHub repo settings on 2026-08-21.
+
+version: 1
+
+# Default branch (from GitHub defaultBranchRef)
+defaultBranch: master
+
+# Merge method for setup/agent PRs.
+# GitHub repo allows: merge commit, squash, and rebase (all enabled).
+# squash is used as the agent default to keep history clean.
+mergeMethod: squash
+
+# A human must review and merge default-branch PRs; agents never self-merge.
+requireHumanMerge: true
